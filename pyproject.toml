@@ -1,0 +1,23 @@
+[project]
+name = "proofread"
+version = "0.1.0"
+description = "语音转文字校对工具 - 通过 LLM 自动校对语音识别文本"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+proofread = "proofread.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["proofread_assistant"]
+
